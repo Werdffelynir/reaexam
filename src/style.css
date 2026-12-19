@@ -1,0 +1,79 @@
+
+
+:root{
+  --gameborder: var(--bordersize) solid var(--bordercolor);
+}
+
+
+html,
+body,
+main
+{
+  width: 100%;
+  height: 100%;
+  font-family: system-ui, sans-serif;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+/*  display: contents;
+  overflow: hidden;*/
+}
+
+#root {
+}
+
+#root>container#screen{}
+#root>container#ui{
+}
+
+.triangleDown{
+  display: block;
+}
+.triangleDown:before{
+  content: " ▼ ";
+  content: " ▾ ";
+}
+.triangleRight:before{
+  content: " ▲ ";
+  content: " ▸ ";
+}
+
+
+
+
+
+
+
+.hud-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  font-family: monospace; /* або твій локальний піксельний/брусковий шрифт */
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+}
+
+.hud-panel,
+.hud-slot,
+.hud-btn {
+  pointer-events: auto;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  background-image: none;
+  transition: none;
+}
+
+.hud-scroll {
+  overflow: auto;
+  scrollbar-width: none;
+}
+.hud-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.hud-film {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  /* сюди легкий noise / scanlines / віньєтка поверх усього */
+}

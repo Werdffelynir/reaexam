@@ -1,0 +1,353 @@
+[
+  {
+    "id": "audios/forest_valley/air_raid_siren",
+    "category": "audios",
+    "type": "audio",
+    "path": "/src/repository/audios/forest_valley/air_raid_siren.mp3",
+    "ext": ".mp3",
+    "size": 481489,
+    "file_name": "air_raid_siren.mp3"
+  },
+  {
+    "id": "audios/forest_valley/footsteps_stone_dirt3",
+    "category": "audios",
+    "type": "audio",
+    "path": "/src/repository/audios/forest_valley/footsteps_stone_dirt3.ogg",
+    "ext": ".ogg",
+    "size": 10779,
+    "file_name": "footsteps_stone_dirt3.ogg"
+  },
+  {
+    "id": "audios/forest_valley/forest",
+    "category": "audios",
+    "type": "audio",
+    "path": "/src/repository/audios/forest_valley/forest.mp3",
+    "ext": ".mp3",
+    "size": 1618176,
+    "file_name": "forest.mp3"
+  },
+  {
+    "id": "audios/forest_valley/river_flow",
+    "category": "audios",
+    "type": "audio",
+    "path": "/src/repository/audios/forest_valley/river_flow.mp3",
+    "ext": ".mp3",
+    "size": 487680,
+    "file_name": "river_flow.mp3"
+  },
+  {
+    "id": "audios/forest_valley/strange_radio_frequency",
+    "category": "audios",
+    "type": "audio",
+    "path": "/src/repository/audios/forest_valley/strange_radio_frequency.mp3",
+    "ext": ".mp3",
+    "size": 300672,
+    "file_name": "strange_radio_frequency.mp3"
+  },
+  {
+    "id": "audios/forest_valley/woodpecker_drumming",
+    "category": "audios",
+    "type": "audio",
+    "path": "/src/repository/audios/forest_valley/woodpecker_drumming.mp3",
+    "ext": ".mp3",
+    "size": 387840,
+    "file_name": "woodpecker_drumming.mp3"
+  },
+  {
+    "id": "fonts/BlockBlueprint",
+    "category": "fonts",
+    "type": "blob",
+    "path": "/src/repository/fonts/BlockBlueprint.ttf",
+    "ext": ".ttf",
+    "size": 67844,
+    "file_name": "BlockBlueprint.ttf"
+  },
+  {
+    "id": "fonts/GoodTiming",
+    "category": "fonts",
+    "type": "blob",
+    "path": "/src/repository/fonts/GoodTiming.otf",
+    "ext": ".otf",
+    "size": 115548,
+    "file_name": "GoodTiming.otf"
+  },
+  {
+    "id": "gltfs/character/Xbot",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/character/Xbot.glb",
+    "ext": ".glb",
+    "size": 2930032,
+    "file_name": "Xbot.glb"
+  },
+  {
+    "id": "gltfs/character/human_warrior_world_of_warcraft",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/character/human_warrior_world_of_warcraft.glb",
+    "ext": ".glb",
+    "size": 142772,
+    "file_name": "human_warrior_world_of_warcraft.glb"
+  },
+  {
+    "id": "gltfs/forest_valley.scene",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/forest_valley.scene.glb",
+    "ext": ".glb",
+    "size": 802664,
+    "file_name": "forest_valley.scene.glb"
+  },
+  {
+    "id": "gltfs/furniture/furniture_armchair",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/furniture/furniture_armchair.glb",
+    "ext": ".glb",
+    "size": 5620,
+    "file_name": "furniture_armchair.glb"
+  },
+  {
+    "id": "gltfs/furniture/furniture_drawers",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/furniture/furniture_drawers.glb",
+    "ext": ".glb",
+    "size": 13332,
+    "file_name": "furniture_drawers.glb"
+  },
+  {
+    "id": "gltfs/furniture/furniture_sofa",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/furniture/furniture_sofa.glb",
+    "ext": ".glb",
+    "size": 6692,
+    "file_name": "furniture_sofa.glb"
+  },
+  {
+    "id": "gltfs/furniture/furniture_stool",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/furniture/furniture_stool.glb",
+    "ext": ".glb",
+    "size": 5944,
+    "file_name": "furniture_stool.glb"
+  },
+  {
+    "id": "gltfs/furniture/furniture_table",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/furniture/furniture_table.glb",
+    "ext": ".glb",
+    "size": 11500,
+    "file_name": "furniture_table.glb"
+  },
+  {
+    "id": "gltfs/furniture/furniture_table2",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/furniture/furniture_table2.glb",
+    "ext": ".glb",
+    "size": 17208,
+    "file_name": "furniture_table2.glb"
+  },
+  {
+    "id": "gltfs/furniture/furniture_wardrobe",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/furniture/furniture_wardrobe.glb",
+    "ext": ".glb",
+    "size": 6004,
+    "file_name": "furniture_wardrobe.glb"
+  },
+  {
+    "id": "gltfs/landscape_river_smooth",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/landscape_river_smooth.glb",
+    "ext": ".glb",
+    "size": 414060,
+    "file_name": "landscape_river_smooth.glb"
+  },
+  {
+    "id": "gltfs/trees/lowpoly_trees_2",
+    "category": "gltfs",
+    "type": "model",
+    "path": "/src/repository/gltfs/trees/lowpoly_trees_2.glb",
+    "ext": ".glb",
+    "size": 251752,
+    "file_name": "lowpoly_trees_2.glb"
+  },
+  {
+    "id": "hdrs/day_2k",
+    "category": "hdrs",
+    "type": "hdr",
+    "path": "/src/repository/hdrs/day_2k.hdr",
+    "ext": ".hdr",
+    "size": 4568000,
+    "file_name": "day_2k.hdr"
+  },
+  {
+    "id": "manifest",
+    "category": "root",
+    "type": "json",
+    "path": "/src/repository/manifest.json",
+    "ext": ".json",
+    "size": 10365,
+    "file_name": "manifest.json"
+  },
+  {
+    "id": "preloadRepository",
+    "category": "root",
+    "type": "blob",
+    "path": "/src/repository/preloadRepository.js",
+    "ext": ".js",
+    "size": 3263,
+    "file_name": "preloadRepository.js"
+  },
+  {
+    "id": "scenes/blank.scene",
+    "category": "scenes",
+    "type": "scene",
+    "path": "/src/repository/scenes/blank.scene.json",
+    "ext": ".scene.json",
+    "size": 12128,
+    "file_name": "blank.scene.json"
+  },
+  {
+    "id": "scenes/street.scene",
+    "category": "scenes",
+    "type": "scene",
+    "path": "/src/repository/scenes/street.scene.json",
+    "ext": ".scene.json",
+    "size": 5501,
+    "file_name": "street.scene.json"
+  },
+  {
+    "id": "textures/ground/grass_05_256",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/ground/grass_05_256.png",
+    "ext": ".png",
+    "size": 425771,
+    "file_name": "grass_05_256.png"
+  },
+  {
+    "id": "textures/ground/roof_cover",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/ground/roof_cover.jpg",
+    "ext": ".jpg",
+    "size": 22323,
+    "file_name": "roof_cover.jpg"
+  },
+  {
+    "id": "textures/ground/water_n",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/ground/water_n.jpg",
+    "ext": ".jpg",
+    "size": 294196,
+    "file_name": "water_n.jpg"
+  },
+  {
+    "id": "textures/sky/sky_cloudy_400_100",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/sky/sky_cloudy_400_100.jpg",
+    "ext": ".jpg",
+    "size": 10337,
+    "file_name": "sky_cloudy_400_100.jpg"
+  },
+  {
+    "id": "textures/sky/sky_evening_2k",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/sky/sky_evening_2k.png",
+    "ext": ".png",
+    "size": 387077,
+    "file_name": "sky_evening_2k.png"
+  },
+  {
+    "id": "textures/sky/treeline_03_2k",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/sky/treeline_03_2k.png",
+    "ext": ".png",
+    "size": 1066981,
+    "file_name": "treeline_03_2k.png"
+  },
+  {
+    "id": "textures/tile/tile_02_256",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/tile/tile_02_256.png",
+    "ext": ".png",
+    "size": 421703,
+    "file_name": "tile_02_256.png"
+  },
+  {
+    "id": "textures/tile/tile_17_256",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/tile/tile_17_256.png",
+    "ext": ".png",
+    "size": 436276,
+    "file_name": "tile_17_256.png"
+  },
+  {
+    "id": "textures/wall/bricks_15_256",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/wall/bricks_15_256.png",
+    "ext": ".png",
+    "size": 428403,
+    "file_name": "bricks_15_256.png"
+  },
+  {
+    "id": "textures/wall/bricks_raw",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/wall/bricks_raw.jpg",
+    "ext": ".jpg",
+    "size": 24929,
+    "file_name": "bricks_raw.jpg"
+  },
+  {
+    "id": "textures/wall/bricks_white_dirty",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/wall/bricks_white_dirty.jpg",
+    "ext": ".jpg",
+    "size": 19327,
+    "file_name": "bricks_white_dirty.jpg"
+  },
+  {
+    "id": "textures/wood/crate",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/wood/crate.png",
+    "ext": ".png",
+    "size": 159383,
+    "file_name": "crate.png"
+  },
+  {
+    "id": "textures/wood/crate_n",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/wood/crate_n.png",
+    "ext": ".png",
+    "size": 424970,
+    "file_name": "crate_n.png"
+  },
+  {
+    "id": "textures/wood/wood",
+    "category": "textures",
+    "type": "image",
+    "path": "/src/repository/textures/wood/wood.png",
+    "ext": ".png",
+    "size": 293613,
+    "file_name": "wood.png"
+  }
+]

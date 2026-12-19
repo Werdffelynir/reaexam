@@ -1,0 +1,713 @@
+[
+  {
+    "id": "images/datalist",
+    "category": "images",
+    "type": "json",
+    "path": "/src/assets/images/datalist.json",
+    "ext": ".json",
+    "size": 88,
+    "file_name": "datalist.json"
+  },
+  {
+    "id": "images/grid/grid__v",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/grid__v.png",
+    "ext": ".png",
+    "size": 7434,
+    "file_name": "grid__v.png"
+  },
+  {
+    "id": "images/grid/grid_trans",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/grid_trans.png",
+    "ext": ".png",
+    "size": 6086,
+    "file_name": "grid_trans.png"
+  },
+  {
+    "id": "images/grid/grid_x2",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/grid_x2.png",
+    "ext": ".png",
+    "size": 1590,
+    "file_name": "grid_x2.png"
+  },
+  {
+    "id": "images/grid/grid_x2",
+    "category": "images",
+    "type": "blob",
+    "path": "/src/assets/images/grid/grid_x2.xcf",
+    "ext": ".xcf",
+    "size": 1160,
+    "file_name": "grid_x2.xcf"
+  },
+  {
+    "id": "images/grid/grid_x2min",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/grid_x2min.png",
+    "ext": ".png",
+    "size": 1395,
+    "file_name": "grid_x2min.png"
+  },
+  {
+    "id": "images/grid/grid_x4",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/grid_x4.png",
+    "ext": ".png",
+    "size": 385,
+    "file_name": "grid_x4.png"
+  },
+  {
+    "id": "images/grid/grid_x8",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/grid_x8.png",
+    "ext": ".png",
+    "size": 392,
+    "file_name": "grid_x8.png"
+  },
+  {
+    "id": "images/grid/tri_pattern",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/tri_pattern.jpg",
+    "ext": ".jpg",
+    "size": 65983,
+    "file_name": "tri_pattern.jpg"
+  },
+  {
+    "id": "images/grid/uv_grid_directx",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/grid/uv_grid_directx.jpg",
+    "ext": ".jpg",
+    "size": 566772,
+    "file_name": "uv_grid_directx.jpg"
+  },
+  {
+    "id": "images/loader",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/loader.png",
+    "ext": ".png",
+    "size": 62906,
+    "file_name": "loader.png"
+  },
+  {
+    "id": "images/nature/Plants_04",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/nature/Plants_04.png",
+    "ext": ".png",
+    "size": 109847,
+    "file_name": "Plants_04.png"
+  },
+  {
+    "id": "images/nature/Tree_01",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/nature/Tree_01.png",
+    "ext": ".png",
+    "size": 158688,
+    "file_name": "Tree_01.png"
+  },
+  {
+    "id": "images/nature/Tree_02",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/nature/Tree_02.png",
+    "ext": ".png",
+    "size": 88952,
+    "file_name": "Tree_02.png"
+  },
+  {
+    "id": "images/nature/grass_v1",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/nature/grass_v1.png",
+    "ext": ".png",
+    "size": 931350,
+    "file_name": "grass_v1.png"
+  },
+  {
+    "id": "images/nature/palmtree",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/nature/palmtree.png",
+    "ext": ".png",
+    "size": 438118,
+    "file_name": "palmtree.png"
+  },
+  {
+    "id": "images/picture",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/picture.png",
+    "ext": ".png",
+    "size": 87854,
+    "file_name": "picture.png"
+  },
+  {
+    "id": "images/retro/BRICK_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/BRICK_1A.PNG",
+    "ext": ".png",
+    "size": 3390,
+    "file_name": "BRICK_1A.PNG"
+  },
+  {
+    "id": "images/retro/BRICK_2B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/BRICK_2B.PNG",
+    "ext": ".png",
+    "size": 3658,
+    "file_name": "BRICK_2B.PNG"
+  },
+  {
+    "id": "images/retro/BRICK_3B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/BRICK_3B.PNG",
+    "ext": ".png",
+    "size": 2994,
+    "file_name": "BRICK_3B.PNG"
+  },
+  {
+    "id": "images/retro/BRICK_3D",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/BRICK_3D.PNG",
+    "ext": ".png",
+    "size": 6595,
+    "file_name": "BRICK_3D.PNG"
+  },
+  {
+    "id": "images/retro/BRICK_4A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/BRICK_4A.PNG",
+    "ext": ".png",
+    "size": 2806,
+    "file_name": "BRICK_4A.PNG"
+  },
+  {
+    "id": "images/retro/BRICK_6D",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/BRICK_6D.PNG",
+    "ext": ".png",
+    "size": 4697,
+    "file_name": "BRICK_6D.PNG"
+  },
+  {
+    "id": "images/retro/CONCRETE_3C",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/CONCRETE_3C.PNG",
+    "ext": ".png",
+    "size": 1651,
+    "file_name": "CONCRETE_3C.PNG"
+  },
+  {
+    "id": "images/retro/CONCRETE_4A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/CONCRETE_4A.PNG",
+    "ext": ".png",
+    "size": 1176,
+    "file_name": "CONCRETE_4A.PNG"
+  },
+  {
+    "id": "images/retro/CONSOLE_1B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/CONSOLE_1B.PNG",
+    "ext": ".png",
+    "size": 1720,
+    "file_name": "CONSOLE_1B.PNG"
+  },
+  {
+    "id": "images/retro/CRATE_1D",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/CRATE_1D.PNG",
+    "ext": ".png",
+    "size": 898,
+    "file_name": "CRATE_1D.PNG"
+  },
+  {
+    "id": "images/retro/CRATE_1E",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/CRATE_1E.PNG",
+    "ext": ".png",
+    "size": 1087,
+    "file_name": "CRATE_1E.PNG"
+  },
+  {
+    "id": "images/retro/CRATE_2C",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/CRATE_2C.PNG",
+    "ext": ".png",
+    "size": 1267,
+    "file_name": "CRATE_2C.PNG"
+  },
+  {
+    "id": "images/retro/CRATE_2M",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/CRATE_2M.PNG",
+    "ext": ".png",
+    "size": 1072,
+    "file_name": "CRATE_2M.PNG"
+  },
+  {
+    "id": "images/retro/DIRT_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/DIRT_1A.PNG",
+    "ext": ".png",
+    "size": 1178,
+    "file_name": "DIRT_1A.PNG"
+  },
+  {
+    "id": "images/retro/DOORTRIM_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/DOORTRIM_1A.PNG",
+    "ext": ".png",
+    "size": 940,
+    "file_name": "DOORTRIM_1A.PNG"
+  },
+  {
+    "id": "images/retro/DOOR_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/DOOR_1A.PNG",
+    "ext": ".png",
+    "size": 1323,
+    "file_name": "DOOR_1A.PNG"
+  },
+  {
+    "id": "images/retro/DOOR_1C",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/DOOR_1C.PNG",
+    "ext": ".png",
+    "size": 1444,
+    "file_name": "DOOR_1C.PNG"
+  },
+  {
+    "id": "images/retro/DOOR_1E",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/DOOR_1E.PNG",
+    "ext": ".png",
+    "size": 1459,
+    "file_name": "DOOR_1E.PNG"
+  },
+  {
+    "id": "images/retro/DOOR_4A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/DOOR_4A.PNG",
+    "ext": ".png",
+    "size": 1161,
+    "file_name": "DOOR_4A.PNG"
+  },
+  {
+    "id": "images/retro/FLOOR_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/FLOOR_1A.PNG",
+    "ext": ".png",
+    "size": 1235,
+    "file_name": "FLOOR_1A.PNG"
+  },
+  {
+    "id": "images/retro/FLOOR_3A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/FLOOR_3A.PNG",
+    "ext": ".png",
+    "size": 1224,
+    "file_name": "FLOOR_3A.PNG"
+  },
+  {
+    "id": "images/retro/FLOOR_4A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/FLOOR_4A.PNG",
+    "ext": ".png",
+    "size": 1563,
+    "file_name": "FLOOR_4A.PNG"
+  },
+  {
+    "id": "images/retro/GRASS_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/GRASS_1A.PNG",
+    "ext": ".png",
+    "size": 2514,
+    "file_name": "GRASS_1A.PNG"
+  },
+  {
+    "id": "images/retro/GRID_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/GRID_1A.PNG",
+    "ext": ".png",
+    "size": 1221,
+    "file_name": "GRID_1A.PNG"
+  },
+  {
+    "id": "images/retro/GRID_2B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/GRID_2B.PNG",
+    "ext": ".png",
+    "size": 2335,
+    "file_name": "GRID_2B.PNG"
+  },
+  {
+    "id": "images/retro/HEDGE_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/HEDGE_1A.PNG",
+    "ext": ".png",
+    "size": 2996,
+    "file_name": "HEDGE_1A.PNG"
+  },
+  {
+    "id": "images/retro/LAB_2B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/LAB_2B.PNG",
+    "ext": ".png",
+    "size": 1320,
+    "file_name": "LAB_2B.PNG"
+  },
+  {
+    "id": "images/retro/LIGHT_1B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/LIGHT_1B.PNG",
+    "ext": ".png",
+    "size": 913,
+    "file_name": "LIGHT_1B.PNG"
+  },
+  {
+    "id": "images/retro/PAPER_1B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/PAPER_1B.PNG",
+    "ext": ".png",
+    "size": 2421,
+    "file_name": "PAPER_1B.PNG"
+  },
+  {
+    "id": "images/retro/PAPER_1E",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/PAPER_1E.PNG",
+    "ext": ".png",
+    "size": 5383,
+    "file_name": "PAPER_1E.PNG"
+  },
+  {
+    "id": "images/retro/PAPER_1F",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/PAPER_1F.PNG",
+    "ext": ".png",
+    "size": 3449,
+    "file_name": "PAPER_1F.PNG"
+  },
+  {
+    "id": "images/retro/PIPES_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/PIPES_1A.PNG",
+    "ext": ".png",
+    "size": 757,
+    "file_name": "PIPES_1A.PNG"
+  },
+  {
+    "id": "images/retro/PIPES_2B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/PIPES_2B.PNG",
+    "ext": ".png",
+    "size": 809,
+    "file_name": "PIPES_2B.PNG"
+  },
+  {
+    "id": "images/retro/RIVET_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/RIVET_1A.PNG",
+    "ext": ".png",
+    "size": 931,
+    "file_name": "RIVET_1A.PNG"
+  },
+  {
+    "id": "images/retro/SAND_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/SAND_1A.PNG",
+    "ext": ".png",
+    "size": 2714,
+    "file_name": "SAND_1A.PNG"
+  },
+  {
+    "id": "images/retro/SLIME_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/SLIME_1A.PNG",
+    "ext": ".png",
+    "size": 2983,
+    "file_name": "SLIME_1A.PNG"
+  },
+  {
+    "id": "images/retro/SLUDGE_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/SLUDGE_1A.PNG",
+    "ext": ".png",
+    "size": 2631,
+    "file_name": "SLUDGE_1A.PNG"
+  },
+  {
+    "id": "images/retro/STEEL_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/STEEL_1A.PNG",
+    "ext": ".png",
+    "size": 845,
+    "file_name": "STEEL_1A.PNG"
+  },
+  {
+    "id": "images/retro/SUPPORT_3A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/SUPPORT_3A.PNG",
+    "ext": ".png",
+    "size": 832,
+    "file_name": "SUPPORT_3A.PNG"
+  },
+  {
+    "id": "images/retro/SUPPORT_4A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/SUPPORT_4A.PNG",
+    "ext": ".png",
+    "size": 844,
+    "file_name": "SUPPORT_4A.PNG"
+  },
+  {
+    "id": "images/retro/TECH_1C",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TECH_1C.PNG",
+    "ext": ".png",
+    "size": 850,
+    "file_name": "TECH_1C.PNG"
+  },
+  {
+    "id": "images/retro/TECH_1E",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TECH_1E.PNG",
+    "ext": ".png",
+    "size": 658,
+    "file_name": "TECH_1E.PNG"
+  },
+  {
+    "id": "images/retro/TECH_2F",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TECH_2F.PNG",
+    "ext": ".png",
+    "size": 854,
+    "file_name": "TECH_2F.PNG"
+  },
+  {
+    "id": "images/retro/TECH_3B",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TECH_3B.PNG",
+    "ext": ".png",
+    "size": 970,
+    "file_name": "TECH_3B.PNG"
+  },
+  {
+    "id": "images/retro/TECH_4E",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TECH_4E.PNG",
+    "ext": ".png",
+    "size": 1558,
+    "file_name": "TECH_4E.PNG"
+  },
+  {
+    "id": "images/retro/TECH_4F",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TECH_4F.PNG",
+    "ext": ".png",
+    "size": 1069,
+    "file_name": "TECH_4F.PNG"
+  },
+  {
+    "id": "images/retro/TILE_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TILE_1A.PNG",
+    "ext": ".png",
+    "size": 2583,
+    "file_name": "TILE_1A.PNG"
+  },
+  {
+    "id": "images/retro/TILE_2C",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/TILE_2C.PNG",
+    "ext": ".png",
+    "size": 2916,
+    "file_name": "TILE_2C.PNG"
+  },
+  {
+    "id": "images/retro/WARN_1A",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/WARN_1A.PNG",
+    "ext": ".png",
+    "size": 648,
+    "file_name": "WARN_1A.PNG"
+  },
+  {
+    "id": "images/retro/WOOD_1C",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/retro/WOOD_1C.PNG",
+    "ext": ".png",
+    "size": 3037,
+    "file_name": "WOOD_1C.PNG"
+  },
+  {
+    "id": "images/svg/filters",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/svg/filters.svg",
+    "ext": ".svg",
+    "size": 6706,
+    "file_name": "filters.svg"
+  },
+  {
+    "id": "images/svg/lights",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/svg/lights.svg",
+    "ext": ".svg",
+    "size": 2307,
+    "file_name": "lights.svg"
+  },
+  {
+    "id": "images/tiles/space2d_tiles",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/tiles/space2d_tiles.png",
+    "ext": ".png",
+    "size": 18202,
+    "file_name": "space2d_tiles.png"
+  },
+  {
+    "id": "images/tiles/terrain_tiles",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/tiles/terrain_tiles.png",
+    "ext": ".png",
+    "size": 4664,
+    "file_name": "terrain_tiles.png"
+  },
+  {
+    "id": "images/ui/color_palette",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/ui/color_palette.png",
+    "ext": ".png",
+    "size": 2527,
+    "file_name": "color_palette.png"
+  },
+  {
+    "id": "images/ui/material",
+    "category": "images",
+    "type": "image",
+    "path": "/src/assets/images/ui/material.png",
+    "ext": ".png",
+    "size": 51564,
+    "file_name": "material.png"
+  },
+  {
+    "id": "locales/en",
+    "category": "locales",
+    "type": "blob",
+    "path": "/src/assets/locales/en.lang",
+    "ext": ".lang",
+    "size": 275,
+    "file_name": "en.lang"
+  },
+  {
+    "id": "locales/ua",
+    "category": "locales",
+    "type": "blob",
+    "path": "/src/assets/locales/ua.lang",
+    "ext": ".lang",
+    "size": 603,
+    "file_name": "ua.lang"
+  },
+  {
+    "id": "manifest",
+    "category": "root",
+    "type": "json",
+    "path": "/src/assets/manifest.json",
+    "ext": ".json",
+    "size": 18598,
+    "file_name": "manifest.json"
+  },
+  {
+    "id": "sounds/ui_click",
+    "category": "sounds",
+    "type": "audio",
+    "path": "/src/assets/sounds/ui_click.ogg",
+    "ext": ".ogg",
+    "size": 9641,
+    "file_name": "ui_click.ogg"
+  },
+  {
+    "id": "sounds/ui_error",
+    "category": "sounds",
+    "type": "audio",
+    "path": "/src/assets/sounds/ui_error.ogg",
+    "ext": ".ogg",
+    "size": 13745,
+    "file_name": "ui_error.ogg"
+  },
+  {
+    "id": "sounds/ui_flutter",
+    "category": "sounds",
+    "type": "audio",
+    "path": "/src/assets/sounds/ui_flutter.ogg",
+    "ext": ".ogg",
+    "size": 10715,
+    "file_name": "ui_flutter.ogg"
+  }
+]

@@ -1,0 +1,21 @@
+~ start
+Nathan: Hello, {{player}}.
+Nathan: What are you doing here?
+
+- I'm looking for work.
+    => work
+
+- Just passing by.
+    => goodbye
+
+~ work
+
+Nathan: I have a job for you.
+
+set quest = true
+=> END
+
+~ goodbye
+
+Nathan: Goodbye.
+=> END

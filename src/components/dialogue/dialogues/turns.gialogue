@@ -1,0 +1,26 @@
+~ start
+Guide: Welcome!
+- Go left
+=> left
+- Go right
+=> right
+- Go forward
+=> forward
+- Go backward
+=> backward
+
+~ left
+Guide: You went left.
+=> END
+
+~ right
+Guide: You went right.
+=> END
+
+~ forward
+Guide: You went forward.
+=> END
+
+~ backward
+Guide: You went backward.
+=> END
