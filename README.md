@@ -1,33 +1,27 @@
-README.md
 
+# DEV
 
-
-#
 ```bash
+npm install
 
-ln -sfn /var/app/rea/src /var/app/reaexam/node_modules/rea
-ln -sfn /var/app/rea/src /var/app/gamemor/node_modules/rea
-
-
-rm -rf /var/app/gamemor/node_modules \
-  && ln -sfn /var/app/reajs/node_modules /var/app/gamemor/node_modules \
-  && ln -sfn /var/app/reajs/src /var/app/gamemor/node_modules/rea
-
-
-
-grep -rnE "ReaComponent|KeyboardManager|Ut\.js" /var/app/game/src /var/app/reajs/src
-
-grep -rnE --exclude-dir=node_modules "ReaComponent|KeyboardManager|Ut\.js" /var/app/reaexam
+# update Rea scr
+npm install rea --no-save
+# or
+npm update rea
+```
 
 
 
-find /var/app/reaexam/src -type f -name "*.js" -exec sed -i 's|"/rea/|"rea/|g; s|'\''/rea/|'\''rea/|g; s|"../../rea/|"rea/|g' {} +
+```bash
+ln -sfn /var/app/reajs/src /var/app/game/node_modules/rea
+
+```
 
 
 
+# npm link
 
-
-ln -s /var/app/rea/rea /var/app/reaexam/rea
-ln -s /var/app/rea/node_modules /var/app/reaexam/node_modules
-
+After instal local pack
+```bash
+cd /var/app/reajs && npm link && cd /var/reajs/game && npm link rea
 ```
