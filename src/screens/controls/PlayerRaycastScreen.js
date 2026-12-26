@@ -12,8 +12,8 @@ import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-
 
 
 import {createCameraControl, addLights, createRenderBundle} from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
-import {EventMouseType} from "/rea/managers/MouseManager.js";
+import {REA_EVENTS} from "rea/Rea.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 // Замінюємо стандартний повільний рейкаст Three.js на BVH
 THREE.Mesh.prototype.raycast = acceleratedRaycast;

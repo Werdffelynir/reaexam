@@ -1,11 +1,11 @@
-import {ReaComponent} from "/rea/ReaComponent.js";
+import {ReaComponent} from "rea/ReaComponent.js";
 import {Rea, REA_EVENTS} from "rea/Rea.js";
-import {KEYS} from "/rea/managers/KeyboardManager.js";
-import {Ut} from "/rea/tools/Ut.js";
+import {KEYS} from "rea/managers/KeyboardManager.js";
+import {Ut} from "rea/tools/Ut.js";
 
 import {SlotUI} from "src/core/managers/Inventory/SlotUI.js";
 import {ItemDatabase} from "../Items/ItemDatabase.js";
-import {Doom} from "/rea/tools/Doom.js";
+import {Doom} from "rea/tools/Doom.js";
 import {REACORE_EVENTS} from "../../ReaCore.js";
 
 
@@ -225,7 +225,7 @@ export class InventoryUI extends ReaComponent {
 
         // 'player:statsChanged'
         this.rea.eventBus.subscribe(REACORE_EVENTS.PlayerStats.statsChanged, (data) => {
-            console.log("JJJJJJ")
+            console.log("REACORE_EVENTS.PlayerStats.statsChanged")
             this.elements.hp.style.width = `${data.hp}%`
             this.elements.stamina.style.width = `${data.stamina}%`
             this.elements.stress.style.width = `${data.stress}%`

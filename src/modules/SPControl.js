@@ -1,7 +1,7 @@
 import {ReaModule} from "rea/ReaModule.js";
 import * as THREE from "three";
 import {multiGLTFLoader} from "/src/utils/basic.js";
-import {SoundManager3D} from "../../rea/web3d/SoundManager3D.js";
+import {SoundManager3D} from "rea/web3d/SoundManager3D.js";
 
 
 /**

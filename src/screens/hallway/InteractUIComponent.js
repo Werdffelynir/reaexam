@@ -1,5 +1,5 @@
-import {ReaComponent} from "/rea/ReaComponent.js";
-import {Rea, REA_EVENTS} from "/rea/Rea.js";
+import {ReaComponent} from "rea/ReaComponent.js";
+import {Rea, REA_EVENTS} from "rea/Rea.js";
 import {REACORE_EVENTS} from "../../core/ReaCore.js";
 
 
@@ -62,7 +62,30 @@ export class InteractUIComponent extends ReaComponent {
         this.create()
         this.rea.uis.register(this.id, this.root)
         this.rea.uis.show(this.id)
+
+        // this._locked = () => {
+        //     console.log(1)
+        // }
+        // this._free = () => {
+        //     console.log(2)
+        // }
     }
+
+    // render({root, parent} = {}) {
+    //
+    //     console.log(1)
+    //     // this.eventBus.subscribe(REACORE_EVENTS.Mouse.locked, this._locked)
+    //     // this.eventBus.subscribe(REACORE_EVENTS.Mouse.free, this._free)
+    //
+    // }
+
+    // unmount(p){
+    //     super.unmount(p)
+    //
+    //     console.log(2)
+    //     // this.eventBus.unsubscribe(REACORE_EVENTS.Mouse.locked, this._locked)
+    //     // this.eventBus.unsubscribe(REACORE_EVENTS.Mouse.free, this._free)
+    // }
 
     showPrompt(message) {
         const formatted = message ? ` [ ${message} ] ` : "";

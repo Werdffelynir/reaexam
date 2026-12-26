@@ -1,4 +1,4 @@
-import {Reactive} from "/rea/Reactive.js";
+import {Reactive} from "rea/Reactive.js";
 import {REACORE_EVENTS} from "../../ReaCore.js";
 
 
@@ -101,9 +101,11 @@ export class PlayerStats {
         this._emitChange();
     }
 
-    _emitChange() {
+    forceUpdateStats() {
+        this._emitChange()
+    }
 
-        console.log('stats.statsChanged')
+    _emitChange() {
         this.eventBus?.publish(REACORE_EVENTS.PlayerStats.statsChanged, {
             hp: this.hp,
             maxHp: this.maxHp,

@@ -1,10 +1,10 @@
 import {ReaScreen} from "rea/ReaScreen.js";
-import {ReaComponent} from "/rea/ReaComponent.js";
-import {REA_EVENTS} from "/rea/Rea.js";
+import {ReaComponent} from "rea/ReaComponent.js";
+import {REA_EVENTS} from "rea/Rea.js";
 import {Ut} from "rea/tools/Ut.js";
 import {loadScene, loadTexture} from "rea/web3d/Ut3D.js";
-import {EventMouseType} from "/rea/managers/MouseManager.js";
-import {KEYS} from "/rea/managers/KeyboardManager.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
+import {KEYS} from "rea/managers/KeyboardManager.js";
 
 import * as THREE from "three";
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -63,7 +63,7 @@ div
 
 
 export class HallwayLockMouseScreen extends ReaScreen {
-    title = "Hallway"
+    title = "Hallway LockMouse"
 
 
     async install() {
@@ -122,7 +122,6 @@ export class HallwayLockMouseScreen extends ReaScreen {
             },
         });
 
-
     }
 
 
@@ -132,6 +131,11 @@ export class HallwayLockMouseScreen extends ReaScreen {
         this.renderer?.dispose()
         this.camera?.dispose()
         this.scene?.dispose()
+
+        this.systemsComposer?.destroy()
+
+        this.rea.uis.hide(this.noteUI.id)
+        this.rea.uis.hide(this.interactUI.id)
     }
 
 
@@ -171,7 +175,6 @@ export class HallwayLockMouseScreen extends ReaScreen {
                     this._lastPrompt = prompt
                     this.interactUIComponent?.showPrompt(prompt)
                 }
-
                 this.levelManager.update(this.playerController.body.position);
             }
 
@@ -225,14 +228,14 @@ export class HallwayLockMouseScreen extends ReaScreen {
         this.equipment = new Equipment(this.eventBus);
         this.inventory = new Inventory(20, 5, this.eventBus);
 
-        this.dialogueSystem = new DialogueSystemAdapter({
+        this.dialogSystem = new DialogueSystemAdapter({
             rea: this.rea,
             eventBus: this.eventBus,
             // component: {}, // Balloon Component; if not set, the default sampler is used.
             dialogues: DIALOGUES,
             dialogueManager: new DialogueManager()
         })
-        this.dialogueSystem.manager.set("player", "Werdffelynir")
+        this.dialogSystem.manager.set("player", "Werdffelynir")
 
 
         this.setDemoItemsInventory()

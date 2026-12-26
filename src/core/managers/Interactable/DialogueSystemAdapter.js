@@ -1,4 +1,4 @@
-import {ReaComponent} from "/rea/ReaComponent.js";
+import {ReaComponent} from "rea/ReaComponent.js";
 import {REACORE_EVENTS} from "../../ReaCore.js";
 
 
@@ -8,28 +8,52 @@ function createDialogueBalloonComponent(dialogSystem) {
     const component = ReaComponent.make({
         id: "DialogueComponent",
         template: `
-div: DialogueManager
+div
   div[onclick=@onclick]
     div
       span.bold: {{state.character}}
       span: {{state.content}}
     div#choices[-id=choices]
     br
-    div.italic.right[data-next=next]: Press Space to continue
+    div.italic.right[data-next=next]: >>>
             `,
         css: `
-#dialogue{  font-size: 120%  }
+#dialogue * {
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+    font-smooth: never;
+    
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    
+    user-select: none;
+    
+    font-family: var(--font-family-mono);
+}
 #dialogue{
+    padding: 5px 5px 0 5px;
     position: absolute; 
     top: 100px;
     left: calc(50% - 200px); 
     width: 400px; 
-    border: var(--cr2) 3px solid; 
-    border-radius: 5px; padding: 5px;
-    background: var(--cc13);
+    image-rendering: pixelated;
+    border: 8px solid transparent;
+    border-image-source: url('/src/assets/images/retro/CRATE_2M.PNG');
+    border-image-slice: 9 fill;   
+    border-image-repeat: round;
+    font-size: 20px;
+    color: #a4a4a4; 
+    text-shadow: -2px 0px 0px #9e6060;
 }
-#dialogue #choices > div{ color:rgb(10, 200, 200); }
-#dialogue #choices > div:hover, #dialogue [data-next]{ color:rgb(185, 227,0); cursor: pointer; }
+#dialogue #choices > div, #dialogue [data-next]{  
+    color: var(--cc19); 
+    cursor: pointer;
+}
+#dialogue #choices > div:hover, #dialogue [data-next]:hover{ 
+    color: var(--cc18); 
+    background-image: url("/src/assets/images/retro/STEEL_1A.PNG");
+    background-repeat: repeat-x;
+}
 #dialogue [data-next]{ font-size: 90% }
 `,
         state: {

@@ -47,11 +47,11 @@ if (!ELECTRICITY_IS_FUCKED) document.head.append(doomc("script", {src:"./reload.
 const core = new ReaCore({
     config: {
         seed: 'special_phrase',
-        fps: ELECTRICITY_IS_FUCKED ? 12 : 30,
+        fps: ELECTRICITY_IS_FUCKED ? 24 : 30,
         time: 1.0,
         width: window.innerWidth * 0.4,
         height: window.innerHeight * 0.4,
-        path: "/rea/",
+        path: "rea/",
         pluginsPath: "/src/plugins/",
         pluginsList: [
             "DockPlugin.js",
@@ -116,39 +116,39 @@ await core.screens.register("GameScreen", new GameScreen(core))
 
 
 // Demos
-// await core.screens.register("FPSBasicScreen", new FPSBasicScreen(core))
-// await core.screens.register("ForestValleyScreen", new ForestValleyScreen(core))
-// await core.screens.register("RandomWalkScreen", new RandomWalkScreen(core))
-// await core.screens.register("MirrorBranchScreen", new MirrorBranchScreen(core))
-// await core.screens.register("DFSClassicScreen", new DFSClassicScreen(core))
-// await core.screens.register("DungeonDummyRoomsScreen", new DungeonDummyRoomsScreen(core))
-// await core.screens.register("CellularAutomataScreen", new CellularAutomataScreen(core))
-// await core.screens.register("BinaryTreeMazeScreen", new BinaryTreeMazeScreen(core))
-// await core.screens.register("SidewinderScreen", new SidewinderScreen(core))
-// await core.screens.register("InstancedMeshScreen", new InstancedMeshScreen(core))
-// await core.screens.register("WaterNormalScreen", new WaterNormalScreen(core))
-// await core.screens.register("TextSpriteScreen", new TextSpriteScreen(core))
-// await core.screens.register("DirectionCompassScreen", new DirectionCompassScreen(core))
-// await core.screens.register("TerrainBasicScreen", new TerrainBasicScreen(core))
-// await core.screens.register("ShapesScreen", new ShapesScreen(core))
-// await core.screens.register("F1RaceScreen", new F1RaceScreen(core))
-// await core.screens.register("TerrainQuadsScreen", new TerrainQuadsScreen(core))
-// await core.screens.register("QuadTerrainScreen", new QuadTerrainScreen(core))
-// await core.screens.register("ExtrudeHolesScreen", new ExtrudeHolesScreen(core))
-// await core.screens.register("RaycastBasicScreen", new RaycastBasicScreen(core))
-// await core.screens.register("ShaderBasicScreen", new ShaderBasicScreen(core))
-// await core.screens.register("PlayerRaycastScreen", new PlayerRaycastScreen(core))
-// await core.screens.register("CollisionMapScreen", new CollisionMapScreen(core))
-// await core.screens.register("CollisionMap2Screen", new CollisionMap2Screen(core))
-// await core.screens.register("BGSkyScreen", new BGSkyScreen(core))
-// await core.screens.register("RenderTargetScreen", new RenderTargetScreen(core))
-// await core.screens.register("CollisionBuildScreen", new CollisionBuildScreen(core))
-// await core.screens.register("CollisionControlScreen", new CollisionControlScreen(core))
-// await core.screens.register("ConversationScreen", new ConversationScreen(core))
+await core.screens.register("FPSBasicScreen", new FPSBasicScreen(core))
+await core.screens.register("ForestValleyScreen", new ForestValleyScreen(core))
+await core.screens.register("RandomWalkScreen", new RandomWalkScreen(core))
+await core.screens.register("MirrorBranchScreen", new MirrorBranchScreen(core))
+await core.screens.register("DFSClassicScreen", new DFSClassicScreen(core))
+await core.screens.register("DungeonDummyRoomsScreen", new DungeonDummyRoomsScreen(core))
+await core.screens.register("CellularAutomataScreen", new CellularAutomataScreen(core))
+await core.screens.register("BinaryTreeMazeScreen", new BinaryTreeMazeScreen(core))
+await core.screens.register("SidewinderScreen", new SidewinderScreen(core))
+await core.screens.register("InstancedMeshScreen", new InstancedMeshScreen(core))
+await core.screens.register("WaterNormalScreen", new WaterNormalScreen(core))
+await core.screens.register("TextSpriteScreen", new TextSpriteScreen(core))
+await core.screens.register("DirectionCompassScreen", new DirectionCompassScreen(core))
+await core.screens.register("TerrainBasicScreen", new TerrainBasicScreen(core))
+await core.screens.register("ShapesScreen", new ShapesScreen(core))
+await core.screens.register("F1RaceScreen", new F1RaceScreen(core))
+await core.screens.register("TerrainQuadsScreen", new TerrainQuadsScreen(core))
+await core.screens.register("QuadTerrainScreen", new QuadTerrainScreen(core))
+await core.screens.register("ExtrudeHolesScreen", new ExtrudeHolesScreen(core))
+await core.screens.register("RaycastBasicScreen", new RaycastBasicScreen(core))
+await core.screens.register("ShaderBasicScreen", new ShaderBasicScreen(core))
+await core.screens.register("PlayerRaycastScreen", new PlayerRaycastScreen(core))
+await core.screens.register("CollisionMapScreen", new CollisionMapScreen(core))
+await core.screens.register("CollisionMap2Screen", new CollisionMap2Screen(core))
+await core.screens.register("BGSkyScreen", new BGSkyScreen(core))
+await core.screens.register("RenderTargetScreen", new RenderTargetScreen(core))
+await core.screens.register("CollisionBuildScreen", new CollisionBuildScreen(core))
+await core.screens.register("CollisionControlScreen", new CollisionControlScreen(core))
+await core.screens.register("ConversationScreen", new ConversationScreen(core))
 await core.screens.register("HallwayScreen", new HallwayScreen(core))
 await core.screens.register("HallwayLockMouseScreen", new HallwayLockMouseScreen(core))
 
 
 await core.setup()
-await core.screens.change("HallwayScreen")
+await core.screens.change("CollisionControlScreen")
 

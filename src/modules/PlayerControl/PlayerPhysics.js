@@ -9,12 +9,13 @@ const _capPt = new THREE.Vector3();
 const _delta = new THREE.Vector3();
 
 export class PlayerPhysics {
-    constructor(bvh, config) {
+    constructor(bvh, config, dynamicColliders = null) {
         this.bvh = bvh;
         this.radius = config.radius ?? 0.35;
         this.standHeight = config.standHeight ?? 1.8;
         this.crouchHeight = config.crouchHeight ?? 1.15;
         this.stepHeight = config.stepHeight ?? 0.3;
+        this.dynamicColliders = dynamicColliders; // todo door
 
         this.capsule = new THREE.Line3();
         this._offset = new THREE.Vector3();
@@ -23,6 +24,10 @@ export class PlayerPhysics {
 
     setBVH(bvh) {
         this.bvh = bvh;
+    }
+    //todo door
+    setDynamicColliders(colliders) {
+        this.dynamicColliders = colliders || [];
     }
 
     canStand(position) {
@@ -79,6 +84,31 @@ export class PlayerPhysics {
                 }
             }
         });
+
+        //todo door
+        for (let i = 0; i < this.dynamicColliders.length; i++) {
+            const col = this.dynamicColliders[i];
+            if (!col.isSolid || !col.box || !col.box.intersectsBox(_box)) continue;
+
+            col.box.getCenter(_triPt);
+            _seg.closestPointToPoint(_triPt, true, _capPt);
+            col.box.clampPoint(_capPt, _triPt);
+
+            const distSq = _capPt.distanceToSquared(_triPt);
+            if (distSq < this.radius * this.radius) {
+                const dist = Math.sqrt(distSq);
+                if (dist > 0.0001) {
+                    _delta.subVectors(_capPt, _triPt).divideScalar(dist);
+                } else {
+                    _delta.set(0, 0, 1);
+                }
+
+                const push = this.radius - dist;
+                _seg.start.addScaledVector(_delta, push);
+                _seg.end.addScaledVector(_delta, push);
+                _box.makeEmpty().expandByPoint(_seg.start).expandByPoint(_seg.end).expandByScalar(this.radius);
+            }
+        }
 
         this.capsule.copy(_seg);
         return grounded;

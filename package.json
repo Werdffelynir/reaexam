@@ -1,7 +1,7 @@
 {
-  "name": "rea",
+  "name": "reaexam",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "scripts": {
     "start": "./watch.sh",
@@ -9,7 +9,7 @@
   },
   "exports": {
     "src/": "/src/",
-    "rea/": "/rea/"
+    "rea/": "/node_modules/rea/"
   },
   "dependencies": {
     "three": "^0.187.0",
@@ -21,6 +21,7 @@
     "earcut": "^3.2.4",
     "simplex-noise": "^4.0.1",
     "lil-gui": "^0.21.0",
-    "stats.js": "^0.17.0"
+    "stats.js": "^0.17.0",
+    "rea": "file:../rea/src"
   }
 }

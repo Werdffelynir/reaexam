@@ -6,7 +6,7 @@ import {FBXLoader} from "three/addons/loaders/FBXLoader.js";
 import {HDRLoader} from "three/addons/loaders/HDRLoader.js";
 import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
 
-import {Ut3D} from "/rea/web3d/Ut3D.js";
+import {Ut3D} from "rea/web3d/Ut3D.js";
 
 import {SPControl} from "../modules/SPControl.js";
 

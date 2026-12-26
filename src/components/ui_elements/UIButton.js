@@ -1,4 +1,4 @@
-import {ReaComponent} from "/rea/ReaComponent.js";
+import {ReaComponent} from "rea/ReaComponent.js";
 import {UtAudio} from "/src/utils/UtAudio.js";
 
 

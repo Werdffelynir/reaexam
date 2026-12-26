@@ -1,5 +1,6 @@
 import { Interactable } from './Interactable.js';
 
+
 export class DialogInteractable extends Interactable {
     constructor(mesh, { npcName, dialogId, dialogNode = 'start' } = {}) {
         super(mesh);
@@ -9,7 +10,7 @@ export class DialogInteractable extends Interactable {
     }
 
     canInteract(context) {
-        return !context.dialogSystem?.isActive;
+        return !context.dialogSystem.isActive;
     }
 
     getPrompt() {
@@ -17,30 +18,6 @@ export class DialogInteractable extends Interactable {
     }
 
     interact(context) {
-        context.dialogSystem?.start(this.dialogId, this.dialogNode);
+        context.dialogSystem.start(this.dialogId, this.dialogNode);
     }
 }
-
-
-
-// import {Interactable} from "./Interactable.js";
-//
-// export class DialogInteractable extends Interactable {
-//     constructor(mesh, { npcName, dialogId } = {}) {
-//         super(mesh);
-//         this.npcName = npcName;
-//         this.dialogId = dialogId;
-//     }
-//
-//     canInteract(context) {
-//         return !context.dialogSystem?.isActive;
-//     }
-//
-//     getPrompt() {
-//         return `Говорити: ${this.npcName}`;
-//     }
-//
-//     interact(context) {
-//         context.dialogSystem?.start(this.dialogId);
-//     }
-// }

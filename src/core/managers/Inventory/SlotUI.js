@@ -1,5 +1,5 @@
-import {ReaComponent} from "/rea/ReaComponent.js";
-import {Cssme} from "/rea/cssme/Cssme.js";
+import {ReaComponent} from "rea/ReaComponent.js";
+import {Cssme} from "rea/cssme/Cssme.js";
 import {UtAudio} from "/src/utils/UtAudio.js";
 
 

@@ -16,7 +16,6 @@ export class PlayerControllerFlyMode {
         this.input = input;
         this.eventBus = eventBus;
 
-        // Конфігурація з дефолтними значеннями
         this.config = {
             walkSpeed: 3.5,
             runSpeed: 7.5,
@@ -28,9 +27,9 @@ export class PlayerControllerFlyMode {
             standEyeY: 1.7,
             crouchEyeY: 1.05,
             radius: 0.35,
-            flySpeed: 10.0,       // <-- 2. Швидкість польоту
-            flyFastSpeed: 22.0,   // <-- Швидкість польоту з Shift
-            flyNoclip: false,     // <-- true = проходити крізь стіни, fa
+            flySpeed: 10.0,       // <-- Flight speed
+            flyFastSpeed: 22.0,   // <-- Flight speed with Shift
+            flyNoclip: false,     // <-- true = pass through walls
             ...config
         };
 
@@ -70,8 +69,10 @@ export class PlayerControllerFlyMode {
         this.isFlying = false; // <-- 3. Стан польоту
         this._flyDir = new THREE.Vector3();
     }
-    setLevel(bvh, spawnPosition) {
+
+    setLevel(bvh, spawnPosition, dynamicColliders = []) {
         this.physics.setBVH(bvh);
+        this.physics.setDynamicColliders(dynamicColliders) // todo door
         this.velocityY = 0;
         this._vel.set(0, 0, 0);
         this.grounded = false;

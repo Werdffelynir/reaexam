@@ -1,6 +1,7 @@
 import {ReaScreen} from "rea/ReaScreen.js";
 import {Ut} from "rea/tools/Ut.js";
 import {loadScene, loadTexture, Ut3D} from "rea/web3d/Ut3D.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 import * as THREE from "three";
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -16,8 +17,8 @@ import {
     createCharacterControl,
     createGroundTexture, canvasTexture
 } from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
-import {Temporary} from "/rea/tools/Temporary.js";
+import {REA_EVENTS} from "rea/Rea.js";
+import {Temporary} from "rea/tools/Temporary.js";
 import {SPControl} from "../modules/SPControl.js";
 
 

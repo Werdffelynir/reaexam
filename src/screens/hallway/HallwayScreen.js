@@ -1,7 +1,7 @@
 import {ReaScreen} from "rea/ReaScreen.js";
 import {loadTexture} from "rea/web3d/Ut3D.js";
-import {EventMouseType} from "/rea/managers/MouseManager.js";
-import {KEYS} from "/rea/managers/KeyboardManager.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
+import {KEYS} from "rea/managers/KeyboardManager.js";
 
 
 import {
@@ -26,6 +26,8 @@ import {DIALOGUES} from "./dialogues.js";
 import {NoteUIComponent} from "./NoteUIComponent.js";
 import {InteractUIComponent} from "./InteractUIComponent.js";
 import {REACORE_EVENTS} from "/src/core/ReaCore.js";
+import {CursorUIComponent} from "./CursorUIComponent.js";
+import {PlayerController} from "../../modules/PlayerControl/PlayerController.js";
 
 
 
@@ -159,17 +161,23 @@ export class HallwayScreen extends ReaScreen {
             if (this.playerController && this.levelManager) {
 
                 // Movement control only if Mouse Button Right is PRESSED
-                // if (this.mouseInput.mouse.right)
-                    this.playerController.update(delta);
+                if (this.mouseInput.mouse.right){
 
-                const prompt = this.interactionManager.update(delta);
-
-                if (this._lastPrompt !== prompt) {
-                    this._lastPrompt = prompt
-                    this.interactUI?.showPrompt(prompt)
                 }
+                this.playerController.update(delta);
 
                 this.levelManager.update(this.playerController.body.position);
+
+                if (!this.mouseInput.mouse.right) {
+
+                    const prompt = this.interactionManager.update(delta);
+
+                    if (this._lastPrompt !== prompt) {
+                        this._lastPrompt = prompt
+                        this.interactUI?.showPrompt(prompt)
+                    }
+
+                }
             }
 
             this.rendererRender()
@@ -216,6 +224,7 @@ export class HallwayScreen extends ReaScreen {
         // })
         multiGLTFLoader({
             "block_d_scene": "/src/repository/gltfs/block_d_scene.glb",
+            // "block_d_scene": "/src/repository/gltfs/mor_hata_scene.glb",
         }).then((models) => {
 
             this.repository = {gltfs: models};
@@ -226,41 +235,14 @@ export class HallwayScreen extends ReaScreen {
     }
 
     initWorldSystemComposer() {
-        this.virtualCursor = new VirtualCursor(this.eventBus);
-        this.eventBus.publish('cursor:enable');  // з'явиться в центрі
-        // eventBus.publish('cursor:disable'); // зникне
 
         // Systems
         this.stats = new PlayerStats(this.eventBus);
         this.equipment = new Equipment(this.eventBus);
         this.inventory = new Inventory(20, 5, this.eventBus);
 
-        this.dialogueSystem = new DialogueSystemAdapter({
-            rea: this.rea,
-            eventBus: this.eventBus,
-            // component: {}, // Balloon Component; if not set, the default sampler is used.
-            dialogues: DIALOGUES,
-            dialogueManager: new DialogueManager()
-        })
-        this.dialogueSystem.manager.set("player", "Werdffelynir")
 
-
-        this.setDemoItemsInventory()
-
-        // UIs
-        this.inventoryUI = new InventoryUI(this.rea)
-        this.inventoryUI.create({
-            stats: this.stats,
-            equipment: this.equipment,
-            inventory: this.inventory,
-        })
-        this.inventoryUI.mount(this.root)
-        this.stats._emitChange()
-
-        this.noteUI = new NoteUIComponent({rea: this.rea})
-        this.interactUI = new InteractUIComponent({rea: this.rea})
-
-        this.playerController = new PlayerControllerFlyMode({
+        this.playerController = new PlayerController({
             camera: this.camera,
             input: this.rea.keyInput.keys,
             eventBus: this.rea.eventBus,
@@ -274,6 +256,34 @@ export class HallwayScreen extends ReaScreen {
             }
         });
 
+
+        this.dialogSystem = new DialogueSystemAdapter({
+            rea: this.rea,
+            eventBus: this.eventBus,
+            // component: {}, // Balloon Component; if not set, the default sampler is used.
+            dialogues: DIALOGUES,
+            dialogueManager: new DialogueManager()
+        })
+
+        this.dialogSystem.manager.set("player", "Werdffelynir")
+        // this.dialogSystem.start("Neighbor2", "start")
+
+        this.setDemoItemsInventory()
+
+        // UIs
+        this.inventoryUI = new InventoryUI(this.rea)
+        this.inventoryUI.create({
+            stats: this.stats,
+            equipment: this.equipment,
+            inventory: this.inventory,
+        })
+        this.inventoryUI.mount(this.root)
+
+        this.stats.forceUpdateStats()
+
+        this.noteUI = new NoteUIComponent({rea: this.rea})
+        this.interactUI = new InteractUIComponent({rea: this.rea})
+
         this.interactionManager = new InteractionManager(
             this.camera,
             {
@@ -286,6 +296,15 @@ export class HallwayScreen extends ReaScreen {
             },
             3
         )
+
+        // UI Custom Cursor
+        this.virtualCursor = new CursorUIComponent({
+            rea: this.rea,
+            interactionManager: this.interactionManager,
+            canvas: this.renderer.domElement
+        });
+        this.eventBus.publish('cursor:enable');  // з'явиться в центрі
+        // eventBus.publish('cursor:disable'); // зникне
 
         this.statsInventoryUpdates = (delta, i) => {
             // TODO: dev
@@ -370,6 +389,20 @@ export class HallwayScreen extends ReaScreen {
         this.rea.eventBus.subscribe(REACORE_EVENTS.Inventory.changed, ({ id, data, ctx }) => {
             this.inventoryUI.fillSlots()
         })
+
+        // this.rea.eventBus.subscribe(REACORE_EVENTS.UIDialogue.started, (payload) => {
+        //     // activeModals.add('dialogue');
+        //     // MouseLocker.unlock();
+        //     console.log(555, payload)
+        // });
+        //
+        // this.rea.eventBus.subscribe(REACORE_EVENTS.UIDialogue.hidden, (payload) => {
+        //     console.log(666, payload)
+        //     // activeModals.delete('dialogue');
+        //     // if (activeModals.size === 0) {
+        //     //     MouseLocker.requestLock(renderer.domElement);
+        //     // }
+        // });
 
         this.rea.eventBus.subscribe(REACORE_EVENTS.Level.usableActivated, ({ id, data, ctx }) => {
             console.log('usableActivated', { id, data, ctx })

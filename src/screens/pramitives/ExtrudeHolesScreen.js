@@ -11,8 +11,9 @@ import {HDRLoader} from "three/addons/loaders/HDRLoader.js";
 import { GUI } from 'lil-gui';
 
 import {createCameraControl, addLights, createRenderBundle} from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
+import {REA_EVENTS} from "rea/Rea.js";
 import {applyBoxUV} from "../terraform/QuadTerrain/geometryUtils.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 
 

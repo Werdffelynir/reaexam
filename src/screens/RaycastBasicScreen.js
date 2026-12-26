@@ -11,8 +11,8 @@ import {HDRLoader} from "three/addons/loaders/HDRLoader.js";
 import { TransformControls } from 'three/addons/controls/TransformControls.js';
 
 import {createCameraControl, addLights, createRenderBundle, createCrate} from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
-import {EventMouseType} from "../../rea/managers/MouseManager.js";
+import {REA_EVENTS} from "rea/Rea.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 
 const CSS = `

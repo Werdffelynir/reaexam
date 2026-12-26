@@ -1,10 +1,10 @@
-import {ReaScreen} from "/rea/ReaScreen.js"
+import {ReaScreen} from "rea/ReaScreen.js"
 import {DialogueManager} from "../components/dialogue/DialogueManager.js";
-import {ReaComponent} from "/rea/ReaComponent.js";
-import {KEYS} from "/rea/managers/KeyboardManager.js";
-import {Doom} from "/rea/tools/Doom.js";
+import {ReaComponent} from "rea/ReaComponent.js";
+import {KEYS} from "rea/managers/KeyboardManager.js";
+import {Doom} from "rea/tools/Doom.js";
 import {UtAudio} from "../utils/UtAudio.js";
-import {Ut} from "../../rea/tools/Ut.js";
+import {Ut} from "rea/tools/Ut.js";
 
 
 

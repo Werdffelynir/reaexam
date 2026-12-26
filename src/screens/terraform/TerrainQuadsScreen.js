@@ -1,6 +1,7 @@
-import {REA_EVENTS} from "/rea/Rea.js";
+import {REA_EVENTS} from "rea/Rea.js";
 import {ReaScreen} from "rea/ReaScreen.js";
 import {loadScene, loadTexture} from "rea/web3d/Ut3D.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 import {Ut} from "rea/tools/Ut.js";
 import * as THREE from "three";

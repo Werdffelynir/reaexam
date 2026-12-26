@@ -8,8 +8,8 @@ import {Entity} from "rea/web2d/Entity.js";
 import {Math2D} from "rea/tools/Math2D.js";
 import {Rea} from "rea/Rea.js";
 import {CircleCollider} from "rea/web2d/Collider2D.js";
-// import {EntityData} from "../../rea/web2d/EntityData.js";
-// import {EntityRegistry} from "../../rea/web2d/EntityRegistry.js";
+// import {EntityData} from "rea/web2d/EntityData.js";
+// import {EntityRegistry} from "rea/web2d/EntityRegistry.js";
 
 
 

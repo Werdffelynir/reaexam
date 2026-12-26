@@ -1,9 +1,9 @@
 import {ReaScreen} from "rea/ReaScreen.js";
-import {ReaComponent} from "/rea/ReaComponent.js";
+import {ReaComponent} from "rea/ReaComponent.js";
 import {Ut} from "rea/tools/Ut.js";
 import {loadScene, loadTexture} from "rea/web3d/Ut3D.js";
-import {REA_EVENTS} from "/rea/Rea.js";
-import {EventMouseType} from "/rea/managers/MouseManager.js";
+import {REA_EVENTS} from "rea/Rea.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 import * as THREE from "three";
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';

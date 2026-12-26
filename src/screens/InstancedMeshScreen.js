@@ -1,6 +1,7 @@
 import {ReaScreen} from "rea/ReaScreen.js";
 import {Ut} from "rea/tools/Ut.js";
 import {loadScene, loadTexture} from "rea/web3d/Ut3D.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 import * as THREE from "three";
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -10,8 +11,8 @@ import {FBXLoader} from "three/addons/loaders/FBXLoader.js";
 import {HDRLoader} from "three/addons/loaders/HDRLoader.js";
 
 import {createCameraControl, addLights, createRenderBundle, multiGLTFLoader} from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
-import {LayerManager} from "/rea/managers/LayerManager.js";
+import {REA_EVENTS} from "rea/Rea.js";
+import {LayerManager} from "rea/managers/LayerManager.js";
 
 import {preloadRepository} from "../repository/preloadRepository.js";
 import {

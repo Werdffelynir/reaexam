@@ -1,6 +1,7 @@
 import {ReaScreen} from "rea/ReaScreen.js";
 import {ReaComponent} from "rea/ReaComponent.js";
 import {UtAudio} from "../utils/UtAudio.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 export class GameScreen extends ReaScreen {
 

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { Interactable } from './Interactable.js';
 
+
 export class ContainerInteractable extends Interactable {
     constructor(mesh, {
         id,

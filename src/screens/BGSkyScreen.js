@@ -10,8 +10,8 @@ import {FBXLoader} from "three/addons/loaders/FBXLoader.js";
 import {HDRLoader} from "three/addons/loaders/HDRLoader.js";
 
 import {createCameraControl, addLights, createRenderBundle, canvasTexture} from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
-import {EventMouseType} from "../../rea/managers/MouseManager.js";
+import {REA_EVENTS} from "rea/Rea.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 
 const CSS = `

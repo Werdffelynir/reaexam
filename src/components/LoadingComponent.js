@@ -1,7 +1,7 @@
-import {ReaComponent} from "/rea/ReaComponent.js";
+import {ReaComponent} from "rea/ReaComponent.js";
 import {Rea, REA_EVENTS} from "rea/Rea.js";
-import {KEYS} from "/rea/managers/KeyboardManager.js";
-import {Ut} from "/rea/tools/Ut.js";
+import {KEYS} from "rea/managers/KeyboardManager.js";
+import {Ut} from "rea/tools/Ut.js";
 
 import {UIButton} from "./ui_elements/UIButton.js";
 

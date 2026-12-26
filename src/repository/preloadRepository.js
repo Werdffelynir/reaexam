@@ -1,4 +1,4 @@
-import { AssetRepositoryLoader } from "/rea/web3d/RepositoryLoader.js";
+import { AssetRepositoryLoader } from "rea/web3d/RepositoryLoader.js";
 
 
 

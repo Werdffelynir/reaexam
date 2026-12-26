@@ -1,5 +1,5 @@
-
 import * as THREE from 'three';
+
 
 
 export class InteractionManager {
@@ -25,9 +25,14 @@ export class InteractionManager {
 
     unregister(interactable) {
         if (!this.items.delete(interactable)) return;
+
         const idx = this.hitMeshes.indexOf(interactable.mesh);
-        if (idx !== -1) this.hitMeshes.splice(idx, 1);
-        if (this.currentTarget === interactable) this.currentTarget = null;
+
+        if (idx !== -1)
+            this.hitMeshes.splice(idx, 1);
+
+        if (this.currentTarget === interactable)
+            this.currentTarget = null;
     }
 
     clear() {
@@ -71,3 +76,4 @@ export class InteractionManager {
         return null;
     }
 }
+

@@ -12,8 +12,8 @@ import { Water } from 'three/examples/jsm/objects/Water.js';
 import { GUI } from 'lil-gui';
 
 import {createCameraControl, addLights, createRenderBundle, multiGLTFLoader} from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
-import {LayerManager} from "/rea/managers/LayerManager.js";
+import {REA_EVENTS} from "rea/Rea.js";
+import {LayerManager} from "rea/managers/LayerManager.js";
 
 import {preloadRepository} from "../repository/preloadRepository.js";
 import {
@@ -24,6 +24,7 @@ import {
 } from "../modules/PlayControl/PlayControl.js";
 // import {SPAnimation, SPControl} from "../modules/SinglePlayerControl/SinglePlayerControl.js";
 // import {SPControl} from "src/modules/SPControl.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 
 

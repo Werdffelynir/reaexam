@@ -1,6 +1,7 @@
 import {ReaScreen} from "rea/ReaScreen.js";
 import {Ut} from "rea/tools/Ut.js";
 import {loadScene, loadTexture} from "rea/web3d/Ut3D.js";
+import {EventMouseType} from "rea/managers/MouseManager.js";
 
 import * as THREE from "three";
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -12,7 +13,7 @@ import {SimplexNoise} from 'three/addons/math/SimplexNoise.js';
 import { GUI } from 'lil-gui';
 
 import {createCameraControl, addLights, createRenderBundle, multiGLTFLoader} from "src/utils/basic.js";
-import {REA_EVENTS} from "/rea/Rea.js";
+import {REA_EVENTS} from "rea/Rea.js";
 
 
 const CSS = `

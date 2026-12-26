@@ -64,8 +64,9 @@ export class PlayerController {
         this._up = new THREE.Vector3(0, 1, 0);
     }
 
-    setLevel(bvh, spawnPosition) {
+    setLevel(bvh, spawnPosition, dynamicColliders = []) {
         this.physics.setBVH(bvh);
+        this.physics.setDynamicColliders(dynamicColliders) // todo door
         this.velocityY = 0;
         this._vel.set(0, 0, 0);
         this.grounded = false;

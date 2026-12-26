@@ -62,6 +62,7 @@ export class LevelManager {
             this.mergedGeometry.boundsTree = bvh;
 
             const spawnPoint = this.spawnPoints.get(spawnName) || fallbackSpawn;
+
             this.playerController.setLevel(bvh, spawnPoint, Array.from(this.doors.values()));
         }
 
@@ -101,9 +102,15 @@ export class LevelManager {
             }
 
             if (obj.isMesh && (obj.name.startsWith('COL_') || obj.name.startsWith('INT_COL_'))) {
+                if (obj.userData.type === 'door') return; // <--- ДОДАЙ ЦЕЙ РЯДОК
                 if (obj.userData.invisible) obj.visible = false;
                 colliderMeshes.push(obj);
             }
+
+            // if (obj.isMesh && (obj.name.startsWith('COL_') || obj.name.startsWith('INT_COL_'))) {
+            //     if (obj.userData.invisible) obj.visible = false;
+            //     colliderMeshes.push(obj);
+            // }
         });
 
         return colliderMeshes;
@@ -278,6 +285,8 @@ export class LevelManager {
                 },
                 onOpen: (c, ctx) => {
                     this._syncContainerState(c);
+
+                    // TODO BUG!!!!
                     this.eventBus?.publish(REACORE_EVENTS.UIContainer.opened, {
                         id: c.id,
                         title: c.title,
